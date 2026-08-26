@@ -9,6 +9,13 @@
 
 </div>
 
+<div align="center">
+  <a href="https://github.com/ViniciusSilva18/scraper-vagas-tech">
+    <img src="https://komarev.com/ghpvc/?username=ViniciusSilva18-scraper-vagas-tech&label=Visualiza%C3%A7%C3%B5es&color=06b6d4&style=flat" alt="Views" />
+  </a>
+</div>
+
+
 ## ✨ Funcionalidades
 - 🔍 Agregação de vagas tech em Portugal
 - 🏷️ Filtros por cargo, localização e salário mínimo
