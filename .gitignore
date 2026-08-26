@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+vagas.csv
+vagas.json
+.DS_Store
